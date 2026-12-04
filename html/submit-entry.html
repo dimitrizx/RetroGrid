@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+	<meta charset="UTF-8">
+	<meta name= "viewport" content="width=device-width, initial-scale=1.0">
+	<meta name= "description" content="RetroGrid - A gaming archive and showcase">
+	<title> Submittal &amp; Entry| Retro Gaming Archive &amp; Showcase </title>
+	<link rel="icon" type="image/png" href="../images/rg-logo.png">
+	<link rel="stylesheet" href="../css/style.css">
+
+</head>
+<body>
+
+<!-- ============== Header & Navigation =============== -->
+<!-- Section 1: shows the navigation tab, the icon/logo and which site is currently active. -->
+
+	<header class="sh" >
+		<div class="con hi">
+			<a href="../index.html" class="brand">
+			<img src="../images/rg-logo.png" alt= "Logo depicting Joystick with Synthwave sun for RetroGrid" width="44" height="44">
+			<span class="brtitle"> RetroGrid </span>
+			</a>
+
+	<nav aria-label="Main Navigation" >
+		<ul class="nlist">
+			<li> <a href= "../index.html" > Home </a> </li>
+			<li> <a href= "about-contact.html" > About &amp; Contact </a> </li>
+			<li> <a href= "register-login.html" class="nav-cta" > Register or Login </a> </li>
+			<li> <a href= "submit-entry.html" class="active" > Submit Entry </a> </li>
+			<li> <a href= "backlog.html"> Backlog </a>  </li>
+			<li> <a href= "testimonials.html"> Feedback </a> </li>
+		</ul>
+	</nav>
+		</div>
+	</header>
+
+<!-- ==================== Main Content ======================-->
+<!-- Section 2: Site rules and regulations -->
+
+<main class="con ps">
+    <h1> Submit a Game Entry </h1>
+
+		<div class="card incard">
+			<h2> Member Access Notice </h2>
+			<p>To prevent spam, inaccurate or inappropriate uploads, submitting media to the RetroGrid archive requires a member account. <strong> <u>Please <a href="register-login.html">Register or Log In</a> </u></strong> before submitting.</p>
+		</div>
+
+<!-- Section 3: Choice selector, information and description addition actions. -->
+
+<div class="card">
+    <form action="#" method="post" enctype="multipart/form-data">
+		<fieldset>
+			<legend> Game Archive Details </legend>
+
+				<label for="gtitle"> Game Title </label>
+				<input type="text" id="gtitle" name="gtitle" placeholder="e.g., Chrono Trigger" required>
+
+<!-- Options selector, release years, game genres, game platform and notes.-->
+
+    <label for="gplatform"> Original Platform </label>
+		<select id="gplatform" name="gplatform" required>
+			<option value="">-- Select Platform --</option>
+			<option value="nes"> NES / Famicom </option>
+			<option value="snes"> SNES / Super Famicom </option>
+			<option value="genesis"> Sega Genesis / Mega Drive </option>
+			<option value="ps1"> PlayStation (PS1)</option>
+			<option value="n64"> Nintendo 64 </option>
+			<option value="pc-dos"> Classic PC / DOS </option>
+			<option value="arcade"> Arcade </option>
+			<option value="other"> Other/Unknown </option>
+		</select>
+
+			<label for="relyear">Release Year</label>
+			<input type="number" id="relyear" name="relyear" min="1980" max="2010" placeholder="1995" required>
+
+			<label for="ggenre">Primary Genre</label>
+			<input type="text" id="ggenre" name="ggenre" placeholder="RPG, Platformer, Shoot 'em up..." required>
+
+			<label for="gnotes">Archive Summary &amp; Notes</label>
+			<textarea id="gnotes" name="gnotes" rows="6" placeholder="Describe gameplay, historical impact, or standout features..." required></textarea>
+        </fieldset>
+	  
+<!-- Section 4: Images, Music/Media (mp.3 or mp.4) upload for visual display and/or audio -->
+
+<fieldset>
+	<legend> Music and Image Media </legend>
+
+		<label for="entimages"> Upload Images (PNG, JPG, GIF, WebP) </label>
+		<input type="file" id="entimages" name="entimages" accept="image/png, image/jpeg, image/gif, image/webp" multiple>
+
+		<label for="entmedia"> Upload Music or Video (MP3, MP4) </label>
+		<input type="file" id="entmedia" name="entmedia" accept=".mp3, audio/mpeg, .mp4, video/mp4" multiple>
+	
+	<div class="hact">
+	
+	<button type="submit" class="btn btn-gold"> Submit Archive Entry </button>
+	<button type="reset" class="btn btn-purple"> Clear Form </button>
+	
+	</div>
+	
+		</fieldset>
+		</form>
+	</div>
+  </main>
+
+<footer class="sfooter">
+
+<!-- ============== Footer content ================ -->
+<!-- Section 5: Copyrighted content and links to register and/or contact. -->
+
+	<div class="con fi">
+	
+		<p> &copy; 2026 RG. Gaming Archive &amp; Showcase. </p>
+		<p> <a href="about-contact.html"> Contact </a> | <a href="register-login.html"> Register or Login </a></p>
+		
+	</div>
+	
+</footer>
+
+
+</body>
+
+</html>

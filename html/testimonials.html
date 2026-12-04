@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+	<meta charset="UTF-8">
+	<meta name= "viewport" content="width=device-width, initial-scale=1.0">
+	<meta name= "description" content="RetroGrid - A gaming archive and showcase">
+	<title> Reviews &amp; Testimonials | Retro Gaming Archive &amp; Showcase </title>
+	<link rel="icon" type="image/png" href="../images/rg-logo.png">
+	<link rel="stylesheet" href="../css/style.css">
+
+</head>
+<body>
+
+<!-- ============== Header & Navigation =============== -->
+<!-- Section 1: shows the navigation tab, the icon/logo and which site is currently active. -->
+
+<header class="sh" >
+	<div class="con hi">
+		<a href="../index.html" class="brand">
+			<img src="../images/rg-logo.png" alt= "Logo depicting Joystick with Synthwave sun for RetroGrid" width="44" height="44">
+			<span class="brtitle"> RetroGrid </span>
+		</a>
+
+	<nav aria-label="Main Navigation" >
+		<ul class="nlist">
+			<li> <a href= "../index.html" > Home </a> </li>
+			<li> <a href= "about-contact.html" > About &amp; Contact </a> </li>
+			<li> <a href= "register-login.html" class="nav-cta" > Register or Login </a> </li>
+			<li> <a href= "submit-entry.html" > Submit Entry </a> </li>
+			<li> <a href= "backlog.html"> Backlog </a>  </li>
+			<li> <a href= "testimonials.html" class="active" > Feedback </a> </li>
+		</ul>
+	</nav>
+	</div>
+</header>
+
+<!-- ==================== Main Content ======================-->
+
+<main class="con ps">
+    <h1> Community Reviews </h1>
+		<p> Share your thoughts on RetroGrid or read feedback from fellow players. </p>
+
+<!-- Section 2: Review submission form -->
+
+<section class="card" aria-label="Write a Review">
+    <h2> Leave a Review </h2>
+		<form action="#" method="post">
+			<fieldset>
+			<legend> Your RetroGrid Review </legend>
+		
+				<label for="revname"> Display Name </label>
+				<input type="text" id="revname" name="revname" placeholder="SunnyBoy24" required>
+
+				<label for="revstars"> Star Rating </label>
+				
+          <select id="revstars" name="revstars" required>
+			<option value="">-- Select a rating --</option>
+            <option value="5">&#9733;&#9733;&#9733;&#9733;&#9733; (5/5)</option>
+            <option value="4">&#9733;&#9733;&#9733;&#9733;&#9734; (4/5)</option>
+            <option value="3">&#9733;&#9733;&#9733;&#9734;&#9734; (3/5)</option>
+            <option value="2">&#9733;&#9733;&#9734;&#9734;&#9734; (2/5)</option>
+            <option value="1">&#9733;&#9734;&#9734;&#9734;&#9734; (1/5)</option>
+          </select>
+		
+          <label for="revtext"> Your Review </label>
+          <textarea id="revtext" name="revtext" rows="4" placeholder="What do you think of the archive?" required></textarea>
+
+          <button type="submit" class="btn btn-gold">Post Review</button>
+		  <button type="reset" class="btn btn-purple"> Clear Form </button>
+		  
+        </fieldset>
+      </form>
+    </section>
+
+<!-- ============== TEST, SAMPLE TESTING AND DISPLAY ============== -->
+<!-- Section 3: Sample Test, showing how the review cards should look -->
+
+<div class="revblock">
+<h2> Review section </h2>
+</div>
+
+  <p> Feedback from fellow retro players, collectors, and archive contributors. </p>
+
+<div class="g3">
+    <div class="tescard">
+    <div class="srating" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <blockquote class="tesquote">
+          &ldquo; Finally a clean retro archive that doesn't bury classic game notes under pop-up ads. The backlog page keeps my weekend playthroughs organized! &rdquo;
+        </blockquote>
+        <p><strong>&mdash; PixelDrifter94</strong></p>
+    </div>
+
+    <div class="tescard">
+        <div class="srating" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <blockquote class="tesquote">
+          &ldquo; Love the dark synthwave theme and custom cursor details. Requiring member login for submissions keeps the archive entries accurate. &rdquo;
+        </blockquote>
+        <p><strong>&mdash; CartridgeKeeper </strong></p>
+    </div>
+
+      <div class="tescard">
+        <div class="srating" role="img" aria-label="4 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+        <blockquote class="tesquote">
+          &ldquo; Super easy to browse on both desktop and smaller screens. Found three forgotten 16-bit gems I hadn't played since childhood. &rdquo;
+        </blockquote>
+        <p><strong>&mdash; SynthWaveRider </strong></p>
+      </div>
+    </div>
+
+  </main>
+
+<!-- ============== Footer content ================ -->
+<!-- Section 4: Copyrighted content and links to register and/or contact. -->
+
+<footer class="sfooter">
+
+	<div class="con fi">
+	
+		<p> &copy; 2026 RG. Gaming Archive &amp; Showcase.</p>
+		<p> <a href="about-contact.html"> Contact</a> | <a href="register-login.html"> Register or Login </a></p>
+		
+	</div>
+	
+</footer>
+
+
+</body>
+
+</html>

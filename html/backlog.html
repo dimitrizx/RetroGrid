@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+	<meta charset="UTF-8">
+	<meta name= "viewport" content="width=device-width, initial-scale=1.0">
+	<meta name= "description" content="RetroGrid - A gaming archive and showcase">
+	<title> Backlog | Retro Gaming Archive &amp; Showcase </title>
+	<link rel="icon" type="image/png" href="../images/rg-logo.png">
+	<link rel="stylesheet" href="../css/style.css">
+
+</head>
+<body>
+
+<!-- ============== Header & Navigation =============== -->
+<!-- Section 1: shows the navigation tab, the icon/logo and which site is currently active. -->
+
+<header class="sh" >
+	<div class="con hi">
+		<a href="../index.html" class="brand">
+			<img src="../images/rg-logo.png" alt= "Logo depicting Joystick with Synthwave sun for RetroGrid" width="44" height="44">
+				<span class="brtitle">RetroGrid</span>
+		</a>
+
+<nav aria-label="Main Navigation" >
+	<ul class="nlist">
+		<li> <a href= "../index.html" >Home</a> </li>
+		<li> <a href= "about-contact.html" > About &amp; Contact </a> </li>
+		<li> <a href= "register-login.html" class="nav-cta" > Register or Login</a> </li>
+		<li> <a href= "submit-entry.html"  > Submit Entry </a> </li>
+		<li> <a href= "backlog.html" class="active" >Backlog </a>  </li>
+		<li> <a href= "testimonials.html"> Feedback </a> </li>
+	</ul>
+</nav>
+	</div>
+</header>
+
+<!-- ==================== Main Content ======================-->
+<!-- Section 2:  Backlog game cards and a quick addition form -->
+
+<main class="con ps">
+    <h1> Retro Gaming Backlog </h1>
+		<p> Track classic titles waiting to be played, currently in progress, or recently cleared. </p>
+
+    <div class="g3" style="margin-bottom: 1.5rem;">
+		<div class="card">
+			<h3>Castlevania: Symphony of the Night</h3>
+				<p><strong>Platform:</strong> PlayStation (1997)</p>
+				<p><strong>Status:</strong> Up Next</p>
+				<p>Exploring Dracula's castle and hunting down hidden relics.</p>
+		</div>
+
+		<div class="card">
+			<h3>Super Metroid</h3>
+			<p><strong>Platform:</strong> SNES (1994)</p>
+			<p><strong>Status:</strong> In Progress</p>
+			<p>Currently navigating Maridia and upgrading beam combos.</p>
+		</div>
+
+		<div class="card">
+			<h3>Streets of Rage 2</h3>
+			<p><strong>Platform:</strong> Sega Genesis (1992)</p>
+			<p><strong>Status:</strong> Completed</p>
+			<p>Cleared arcade mode with iconic Yuzo Koshiro soundtrack.</p>
+		</div>
+    </div>
+
+<!-- Form addtition of your own content -->
+
+<div class="card">
+    <h2> Add a Title to Your Backlog </h2>
+		<form action="#" method="post">
+			<label for="backlog-title"> Game Title </label>
+			<input type="text" id="backlog-title" name="backlog-title" placeholder="e.g., Mega Man X" required>
+
+			<label for="backlog-status"> Play Status </label>
+			
+        <select id="backlog-status" name="backlog-status">
+			<option value="up-next"> Up Next </option>
+			<option value="in-progress"> In Progress </option>
+			<option value="completed"> Completed </option>
+        </select>
+
+        <button type="submit" class="btn btn-purple"> Add to Backlog </button>
+		<button type="reset" class="btn btn-purple"> Clear Form </button>
+		
+      </form>
+    </div>
+  </main>
+
+<!-- ============== Footer content ================ -->
+<!-- Section 4: Copyrighted content and links to register and/or contact. -->
+
+<footer class="sfooter">
+
+	<div class="con fi">
+	
+		<p> &copy; 2026 RG. Gaming Archive &amp; Showcase. </p>
+		<p> <a href="about-contact.html"> Contact</a> | <a href="register-login.html"> Register or Login </a></p>
+		
+	</div>
+	
+</footer>
+
+
+</body>
+
+</html>
