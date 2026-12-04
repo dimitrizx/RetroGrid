@@ -20,23 +20,23 @@
 }
 
 body {
-  background-color: #100421;
-  color: #f2f4f8;
-  font-family: Verdana, Geneva, Tahoma, sans-serif;
-  line-height: 1.6;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
+	background-color:#0F091A;
+	color: #f2f4f8;
+	font-family: Verdana, Geneva, Tahoma, sans-serif;
+	line-height: 1.6;
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
 }
 
 main {
-  flex: 1;
+	flex: 1;
 }
 
 h1, h2, h3, h4 {
-  font-family: 'Trebuchet MS', 'Segoe UI', Arial, sans-serif;
-  line-height: 1.25;
-  margin-bottom: 0.75rem;
+	font-family: 'Trebuchet MS', 'Segoe UI', Arial, sans-serif;
+	line-height: 1.25;
+	margin-bottom: 0.75rem;
 }
 
 h1 { font-size: 2rem; color: #ED9824; }
@@ -44,30 +44,30 @@ h2 { font-size: 1.5rem; color: var(--text-primary); }
 h3 { font-size: 1.2rem; color: #755A9C;}
 
 p {
-  margin-bottom: 1rem;
-  color: var(--text-muted);
+	margin-bottom: 1rem;
+	color: var(--text-muted);
 }
 
 a {
-  color: #A220C9;
-  text-decoration: none;
+	color: #A220C9;
+	text-decoration: none;
 }
 
 a:hover,
 a:focus-visible {
-  color: var(--accent-gold);
+	color: var(--accent-gold);
 }
 
 img {
-  max-width: 100%;
-  height: auto;
-  display: block;
+	max-width: 100%;
+	height: auto;
+	display: block;
 }
 
 .con {
-  width: 92%;
-  max-width: 1100px;
-  margin: 0 auto;
+	width: 92%;
+	max-width: 1100px;
+	margin: 0 auto;
 }
 
 /* =========================================
@@ -75,77 +75,80 @@ img {
    ========================================= */
    
 .sh {
-  background-color: #1E0A30;
-  border-bottom: 2px solid gold ;
-  padding: 0.85rem 0;
+	background-color: #1E0A30;
+	border-bottom: 2px solid gold ;
+	padding: 0.85rem 0;
+}
+
+.sh nav a::before {
+	content: "▶";
+	color: #b8c0d4;
+	font-size: 0.75em;
+	display: inline-block;
+	margin-right: 4px;
+}
+
+.sh nav a:hover::before,
+.sh nav a.active::before {
+	color:var(--accent-gold);
 }
 
 .hi {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
 }
 
 .brand {
-  display: flex;
-  align-items: center;
-  gap: 0.65rem;
-  color: var(--text-primary);
+	display: flex;
+	align-items: center;
+	gap: 0.65rem;
+	color: var(--text-primary);
 }
 
 .brtitle {
-  font-family: 'Trebuchet MS', 'Segoe UI', Arial, sans-serif;
-  font-size: 1.45rem;
-  font-weight: bold;
-  letter-spacing: 0.5px;
+	font-family: 'Trebuchet MS', 'Segoe UI', Arial, sans-serif;
+	font-size: 1.45rem;
+	font-weight: bold;
+	letter-spacing: 0.5px;
 }
 
 .nlist {
-  list-style: none;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem 1.1rem;
+	list-style: none;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.5rem 1.1rem;
 }
 
 .nlist a {
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-  padding: 0.35rem 0.5rem 0.35rem 1.25rem;
-  color: var(--text-primary);
-  font-size: 0.92rem;
-  border-radius: 4px;
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	padding: 0.35rem 0.5rem 0.35rem 1.25rem;
+	color: var(--text-primary);
+	font-size: 0.92rem;
+	border-radius: 4px;
 }
 
 /* Custom hover/focus marker + custom cursor */
 
 .nlist a:hover,
 .nlist a:focus-visible {
-  color: var(--accent-gold);
-  cursor: url('../images/nav-pointer.png') 4 2, pointer;
-}
-
-.nlist a:hover::before,
-.nlist a:focus-visible::before,
-.nlist a.active::before {
-  content: "▶";
-  position: absolute;
-  left: 0.25rem;
-  font-size: 0.75rem;
-  color: var(--accent-gold);
+	color: var(--accent-gold);
+	cursor: url('../images/nav-pointer.png') 4 2, pointer;
 }
 
 .nlist a.active {
-  color: var(--accent-gold);
-  font-weight: bold;
+	color: var(--accent-gold);
+	font-weight: bold;
 }
 
 .nlist a.nav-cta {
-  border: 1px solid var(--accent-purple);
-  background-color: rgba(168, 85, 247, 0.14);
+	border: 1px solid var(--accent-purple);
+	background-color: rgba(168, 85, 247, 0.14);
 }
 
 /* ===========================
@@ -153,98 +156,98 @@ img {
    =========================== */
    
 .hero {
-  padding: 1.75rem 0 1rem;
+	padding: 1.75rem 0 1rem;
 }
 
 .hero-box {
-  background-color: #211C2B;
-  border: 2px solid;
-  border-radius: 8px;
-  overflow: hidden;
-  border-color: var(--accent-purple);
+	background-color: #211C2B;
+	border: 2px solid;
+	border-radius: 8px;
+	overflow: hidden;
+	border-color: var(--accent-purple);
 }
 
 .hero-img {
-  width: 100%;
-  max-height: 360px;
-  object-fit: cover;
-  border-bottom: 2px solid;
-  border-color: var(--accent-purple);
+	width: 100%;
+	max-height: 360px;
+	object-fit: cover;
+	border-bottom: 2px solid;
+	border-color: var(--accent-purple);
 }
 
 .hcontent {
-  padding: 1.5rem;
+	padding: 1.5rem;
 }
 
 .hact {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-  margin-top: 0.5rem;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.75rem;
+	margin-top: 0.5rem;
 }
 
 .btn {
-  display: inline-block;
-  padding: 0.6rem 1.15rem;
-  border-radius: 5px;
-  font-family: Verdana, Geneva, Tahoma, sans-serif;
-  font-size: 0.92rem;
-  font-weight: bold;
-  border: 2px solid transparent;
-  cursor: pointer;
+	display: inline-block;
+	padding: 0.6rem 1.15rem;
+	border-radius: 5px;
+	font-family: Verdana, Geneva, Tahoma, sans-serif;
+	font-size: 0.92rem;
+	font-weight: bold;
+	border: 2px solid transparent;
+	cursor: pointer;
 }
 
 .btn-gold {
-  background-color: var(--accent-gold);
-  color: #12141d;
+	background-color: var(--accent-gold);
+	color: #12141d;
 }
 
 .btn-gold:hover {
-  background-color: #fcd34d;
-  color: #12141d;
+	background-color: #fcd34d;
+	color: #12141d;
 }
 
 .btn-purple {
-  background-color: transparent;
-  border-color: var(--accent-purple);
-  color: var(--text-primary);
+	background-color: transparent;
+	border-color: var(--accent-purple);
+	color: var(--text-primary);
 }
 
 .btn-purple:hover {
-  background-color: var(--accent-purple);
-  color: #ffffff;
+	background-color: var(--accent-purple);
+	color: #ffffff;
 }
 
 /* ==========================
    4. Layout Grids & Cards
    ========================== */
 .ps {
-  padding: 1.75rem 0 2.5rem;
+	padding: 1.75rem 0 2.5rem;
 }
 
 .g2 {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-  gap: 1.25rem;
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+	gap: 1.25rem;
 }
 
 .g3 {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 1.25rem;
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+	gap: 1.25rem;
 }
 
 .card {
-  background-color: #211C2B;
-  border: 1px solid;
-  border-radius: 8px;
-  padding: 1.35rem;
-  border-color: var(--accent-purple);
+	background-color: #211C2B;
+	border: 1px solid;
+	border-radius: 8px;
+	padding: 1.35rem;
+	border-color: var(--accent-purple);
 }
 
 .card ul {
-  padding-left: 1.25rem;
-  color: var(--text-muted);
+	padding-left: 1.25rem;
+	color: var(--text-muted);
 }
 
 .incard {
@@ -252,11 +255,11 @@ img {
 }
 
 .card li {
-  margin-bottom: 0.45rem;
+	margin-bottom: 0.45rem;
 }
 
 .revblock {
-  margin-top: 1rem;	
+	margin-top: 1rem;	
 }
 
 
@@ -264,36 +267,36 @@ img {
    5. Forms (Consistent Font Inheritance)
    ========================================= */
 form {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
 }
 
 fieldset {
-  border: 1px solid var(--border-color);
-  border-radius: 6px;
-  padding: 1.15rem;
+	border: 1px solid var(--border-color);
+	border-radius: 6px;
+	padding: 1.15rem;
 }
 
 legend {
-  padding: 0 0.5rem;
-  color: var(--accent-gold);
-  font-weight: bold;
+	padding: 0 0.5rem;
+	color: var(--accent-gold);
+	font-weight: bold;
 }
 
 label {
-  display: block;
-  margin-bottom: 0.35rem;
-  font-size: 0.9rem;
-  color: var(--text-primary);
+	display: block;
+	margin-bottom: 0.35rem;
+	font-size: 0.9rem;
+	color: var(--text-primary);
 }
 
 input,
 select,
 textarea,
 button {
-  font-family: inherit;
-  font-size: 0.95rem;
+	font-family: inherit;
+	font-size: 0.95rem;
 }
 
 input[type="text"],
@@ -302,21 +305,21 @@ input[type="password"],
 input[type="number"],
 select,
 textarea {
-  width: 100%;
-  padding: 0.55rem 0.7rem;
-  background-color: #1C1426 ;
-  color: var(--text-primary);
-  border: 1px solid var(--border-color);
-  border-radius: 4px;
-  margin-bottom: 0.85rem;
-  border-color: #332947;
+	width: 100%;
+	padding: 0.55rem 0.7rem;
+	background-color: #1C1426 ;
+	color: var(--text-primary);
+	border: 1px solid var(--border-color);
+	border-radius: 4px;
+	margin-bottom: 0.85rem;
+	border-color: #332947;
 }
 
 input:focus,
 select:focus,
 textarea:focus {
-  outline: 2px solid var(--accent-purple);
-  border-color: var(--accent-purple);
+	outline: 2px solid var(--accent-purple);
+	border-color: var(--accent-purple);
 }
 
 
@@ -325,34 +328,34 @@ textarea:focus {
    6. Testimonials + Quote Font
    ================================ */
 .tescard {
-  background-color: #211C2B;
-  border: 1px solid;
-  border-radius: 8px;
-  padding: 1.25rem;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  border-color: var(--accent-purple);
+	background-color: #211C2B;
+	border: 1px solid;
+	border-radius: 8px;
+	padding: 1.25rem;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	text-align: center;
+	border-color: var(--accent-purple);
 }
 
 .srating {
-  color: var(--accent-gold);
-  font-size: 1.15rem;
-  letter-spacing: 2px;
-  margin: 0.25rem 0 0.65rem;
+	color: var(--accent-gold);
+	font-size: 1.15rem;
+	letter-spacing: 2px;
+	margin: 0.25rem 0 0.65rem;
 }
 
 .tesquote {
-  font-family: 'Comic Sans MS', 'Trebuchet MS', cursive, sans-serif;
-  color: var(--text-primary);
-  background-color: #1C1426 ;
-  border: 1px solid;
-  border-color: #332947;
-  border-radius: 6px;
-  padding: 0.85rem 1rem;
-  margin: 0.35rem 0;
-  width: 100%;
+	font-family: 'Comic Sans MS', 'Trebuchet MS', cursive, sans-serif;
+	color: var(--text-primary);
+	background-color: #1C1426 ;
+	border: 1px solid;
+	border-color: #332947;
+	border-radius: 6px;
+	padding: 0.85rem 1rem;
+	margin: 0.35rem 0;
+	width: 100%;
 }
 
 
@@ -360,19 +363,19 @@ textarea:focus {
    7. Footer
    ============ */
 .sfooter {
-  background-color: #1E0A30;
-  border-top: 2px solid rebeccapurple;
-  padding: 1.25rem 0;
-  font-size: 0.85rem;
+	background-color: #1E0A30;
+	border-top: 2px solid rebeccapurple;
+	padding: 1.25rem 0;
+	font-size: 0.85rem;
 }
 
 .fi {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 0.75rem;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	gap: 0.75rem;
 }
 
 .fi p {
-  margin-bottom: 0;
+	margin-bottom: 0;
 }
