@@ -237,6 +237,10 @@ img {
 	gap: 1.25rem;
 }
 
+.cardstl {
+	margin-bottom: 1.5rem;
+}
+
 .card {
 	background-color: #211C2B;
 	border: 1px solid;
